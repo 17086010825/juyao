@@ -1,0 +1,192 @@
+<!--
+ * @Description: 查看底价
+ * @Version: 1.0
+ * @Author: sunye
+ * @Date: 2023-03-24 10:11:20
+ * @LastEditors: sunye
+ * @LastEditTime: 2023-03-24 11:16:51
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>历史底价</title>
+  <!-- <link rel="stylesheet" href="https://static.hezhongfangchan.com/static/web/asset/vant/vant4.css" /> -->
+  <link rel="stylesheet" href="http://192.168.0.4:8001/static/web/assets/vant/vant4.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+
+    #main {
+      margin: auto;
+    }
+
+  </style>
+  <!-- <script src="https://static.hezhongfangchan.com/static/web/asset/vue/vue-3.2.47.min.js"></script>
+  <script src="https://static.hezhongfangchan.com/static/web/asset/vant/vant4.min.js"></script>
+  <script src="https://static.hezhongfangchan.com/static/web/asset/axios/axios-0.27.2.min.js"></script>
+  <script src="https://static.hezhongfangchan.com/static/web/asset/echarts/echarts-5.4.4.min.js"></script> -->
+  <script src="http://192.168.0.4:8001/static/web/assets/vue/vue-3.2.47.min.js"></script>
+  <script src="http://192.168.0.4:8001/static/web/assets/axios/axios-0.27.2.min.js"></script>
+  <script src="http://192.168.0.4:8001/static/web/assets/echarts/echarts-5.4.4.min.js"></script>
+</head>
+
+<body>
+  <div id="app" class="container">
+    <div class="title">历史底价</div>
+    <div id="main" style="width: 600px;height:400px;"></div>
+  </div>
+
+  <script>
+    const {
+      ref,
+      reactive,
+      onMounted,
+      computed
+    } = Vue;
+    const app = Vue.createApp({
+      setup() {
+        const loading = ref(true)
+        const state = reactive({
+          dev: 'http://192.168.0.4:8008',
+          pro: 'http://192.168.0.4:8008',
+          xData: [], //时间轴
+          yData: [], //底价轴
+          priceSellMin: ''
+        })
+
+        const basicData = computed(() => {
+          return state.basicData || {}
+        })
+
+        onMounted(async () => {
+          getHousePrice()
+          initChart()
+        })
+
+        /**
+         * url: https://static.hezhongfangchan.com/static/web/h5/houseSource.html?token=0799640f-a86f-422d-9710-16e841fc6a3c&env=develop&houseId=1636310444056420353
+         * url: http://192.168.0.4:8001/static/web/h5/houseSource.html?env=develop&houseId=1636310444056420353
+         * houseId: 房源id
+         * env: develop || production
+         **/
+        const getUrlParams = () => {
+          const searchUrl = location.search
+          const params = new URLSearchParams(searchUrl)
+          const valueObj = Object.fromEntries(params)
+          return valueObj
+        }
+
+        // url参数
+        const urlParams = getUrlParams()
+
+        // axios实例
+        const instance = axios.create({
+          baseURL: urlParams.env === 'production' ? state.pro : state.dev,
+          timeout: 30000,
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${urlParams.token}`
+          },
+        })
+
+        // 获取房源底价
+        const getHousePrice = () => {
+          instance
+            .get(`/business/houseSecondDetails/queryPriceSell/${urlParams.houseId}`, {
+              params: {
+                size: 10
+              }
+            })
+            .then((res) => {
+              const data = res.data && res.data.data ? res.data.data : res.data
+              state.priceSellMin = data.priceSellMin || 0
+              data.variationlList && data.variationlList.forEach(i => {
+                // yData数组对象三个字段value,time,price
+                const obj = {
+                  value: i.variableBasePrice,
+                  time: i.bargainDate,
+                  price: i.bargainPrice
+                }
+                state.yData.push(obj)
+                state.xData.push(i.bargainDate)
+              });
+              initChart()
+              loading.value = false
+            })
+            .catch((err) => {
+              loading.value = false
+              console.log('err:', err)
+            })
+        }
+
+        const initChart = () => {
+          const lineChart = {
+            title: {
+              text: `目前底价：${state.priceSellMin}万`
+            },
+            // 悬停提示
+            tooltip: {
+              trigger: 'axis',
+              axisPointer: {
+                type: 'cross',
+                crossStyle: {
+                  color: '#999',
+                },
+              },
+              backgroundColor: 'rgba(0,0,0,0.5)',
+              color: '#fff',
+              formatter(params) {
+                const div =
+                  `<div style='color:#fff'>变动时间：${params[0].data.time}</div>` +
+                  `<div style='color:#fff'>变动金额：${params[0].data.price}</div>`
+                return div
+              },
+            },
+            xAxis: {
+              type: 'category',
+              data: state.xData,
+              axisLabel: {
+                interval: 0,
+                rotate: 40,
+              },
+            },
+            yAxis: {
+              type: 'value'
+            },
+            series: [{
+              data: state.yData,
+              type: 'line'
+            }]
+          };
+          //初始化echarts实例
+          const myLineChart = echarts.init(document.getElementById('main'));
+          //使用制定的配置项和数据显示图表
+          myLineChart.setOption(lineChart);
+        }
+
+        return {
+          state,
+          loading,
+          basicData
+        }
+      }
+    })
+    app.mount('#app')
+
+  </script>
+</body>
+
+</html>

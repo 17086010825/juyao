@@ -1,0 +1,24 @@
+{
+  "element下拉选": {
+    "prefix": "form-select",
+    "body": [
+      "<el-form-item",
+      "\tlabel=\"类型$1\"",
+      "\tprop=\"AAAAA$2\"",
+      "\t:rules=\"[",
+      "\t\t{",
+      "\t\t\trequired: true$3,",
+      "\t\t\tmessage: '请选择$4',",
+      "\t\t\ttrigger: 'change',",
+      "\t\t},",
+      "\t]\"",
+      ">",
+      "\t<el-select v-model=\"formState.FFFFF$5\" placeholder=\"请选择$6\" filterable multiple collapse-tags collapse-tags-tooltip$7 class=\"jy-el-select\">",
+      "\t\t<el-option v-for=\"item in enumMap['PaymentEnum']\" :key=\"item.code\" :label=\"item.label\" :value=\"item.code\" />$8",
+      "\t\t<el-option label=\"本人\" :value=\"1\" />$9",
+      "\t</el-select>",
+      "</el-form-item>"
+    ],
+    "description": "el-form-select"
+  }
+}

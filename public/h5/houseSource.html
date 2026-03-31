@@ -1,0 +1,277 @@
+<!--
+ * @Description: 房源分h5
+ * @Version: 1.0
+ * @Author: zengxianghui
+ * @Date: 2023-03-19 10:52:36
+ * @LastEditors: zengxianghui
+ * @LastEditTime: 2023-03-20 16:07:14
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>房源分</title>
+  <!-- <link rel="stylesheet" href="https://static.hezhongfangchan.com/static/web/asset/vant/vant4.css" /> -->
+  <link rel="stylesheet" href="http://192.168.0.4:8001/static/web/assets/vant/vant4.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    .sub-title {
+      background: #e4e7ec;
+      color: #3370ff;
+      text-align: center;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 7px;
+      border-radius: 32px;
+      margin: 0 20vw;
+      margin-bottom: 20px;
+    }
+    .content-box {
+      padding: 10px 20px;
+    }
+    .general-title {
+      color: #252525;
+      font-weight: 400;
+    }
+    .time-box {
+      margin-bottom: 18px;
+
+      font-weight: 400;
+      margin-top: 5px;
+    }
+    .time-box-title {
+      font-size: 0.8rem;
+      color: #b6babf;
+    }
+    .time-box-info {
+      margin-left: 5px;
+      color: #b6babf;
+    }
+    .source-box {
+      margin-bottom: 20px;
+    }
+    .source-title {
+      font-size: 1rem;
+      font-family: PingFangSC-Medium, PingFang SC;
+      font-weight: 500;
+      color: #B6BABF;
+      position: relative;
+      left: -8px;
+    }
+    .source-des {
+      display: grid;
+      grid-template-columns: 50% 50%;
+      padding-top: 12px;
+      gap: 12px;
+    }
+  </style>
+  <!-- <script src="https://static.hezhongfangchan.com/static/web/asset/vue/vue-3.2.47.min.js"></script>
+  <script src="https://static.hezhongfangchan.com/static/web/asset/vant/vant4.min.js"></script>
+  <script src="https://static.hezhongfangchan.com/static/web/asset/axios/axios-0.27.2.min.js"></script>
+  <script src="https://static.hezhongfangchan.com/static/web/asset/echarts/echarts-5.4.4.min.js"></script> -->
+  <script src="http://192.168.0.4:8001/static/web/assets/vue/vue-3.2.47.min.js"></script>
+  <script src="http://192.168.0.4:8001/static/web/assets/vant/vant4.min.js"></script>
+  <script src="http://192.168.0.4:8001/static/web/assets/axios/axios-0.27.2.min.js"></script>
+  <script src="http://192.168.0.4:8001/static/web/assets/echarts/echarts-5.4.4.min.js"></script>
+</head>
+<body>
+  <div id="app" class="container">
+    <div v-if="state.sourceList" id="chart" style="width: 100%;height: 300px"></div>
+    <van-skeleton title avatar :row="15" :loading="loading" >
+      <div class="content" v-if="state.sourceList">
+        <div class="sub-title">房源分：{{ basicData.houseTotal }}</div>
+        <div class="content-box">
+          <div class="general-title">以下为大数据打分核心指标：</div>
+          <div class="time-box">
+            <span class="time-box-title">数据更新时间：</span>
+            <span class="time-box-title">{{ basicData.lastUpdate }} </span>
+          </div>
+
+          <div class="source-box">
+            <div class="source-title">【价格竞争力：{{ basicData.priceSubtotal }}分】</div>
+            <div class="source-des">
+              <div>成交价竞争分：{{ basicData.dealScore }}分</div>
+              <div>挂排价竞争分：{{ basicData.sellingScore }}分</div>
+            </div>
+          </div>
+
+          <div class="source-box">
+            <div class="source-title">【房源热度：{{ basicData.priceSubtotal }}分】</div>
+            <div class="source-des">
+              <div>30天内跟进：{{ basicData.dealScore }}</div>
+              <div>30天内带看：{{ basicData.sellingScore }}</div>
+              <div>30天内推广：{{ basicData.promotionNum }}</div>
+            </div>
+          </div>
+
+          <div class="source-box">
+            <div class="source-title">【住房宝热度：{{ basicData.hezSubtotal }}分】</div>
+            <div class="source-des">
+              <div>月浏览量：{{ basicData.browseNum }}</div>
+              <div>月收藏量：{{ basicData.collectNum }}</div>
+              <div>月商机量：{{ basicData.opportunityNum }}</div>
+            </div>
+          </div>
+
+          <div class="source-box">
+            <div class="source-title">【业主配合度：{{ basicData.cooperateSubtotal }}分】</div>
+            <div class="source-des">
+              <div>是否随时看房：{{ basicData.flagWatch }}</div>
+              <div>是否有钥匙：{{ basicData.flagKey }}</div>
+              <div>VIP封盘：{{ basicData.flagCollection }}</div>
+              <div>30天内议价：{{ basicData.depreciateAmout }}</div>
+            </div>
+          </div>
+
+          <div class="source-box">
+            <div class="source-title">【房源优势：{{ basicData.advantageSubtotal }}分】</div>
+            <div class="source-des">
+              <div>近地铁：{{ basicData.flagMetro }}</div>
+              <div>把山临街：{{ basicData.flagEdge }}</div>
+              <div>楼层：{{ basicData.flagTop }}</div>
+              <div>产权过五：{{ basicData.flagTaxation }}</div>
+              <div>装修：{{ basicData.flagLuxury }}</div>
+              <div>房龄：{{ basicData.houseAge }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </van-skeleton>
+  </div>
+
+<script>
+  const { ref, reactive, onMounted, computed } = Vue;
+  const app = Vue.createApp({
+    setup() {
+      const loading = ref(true)
+      const state = reactive({
+        dev: 'http://192.168.0.4:8008',
+        pro: 'http://192.168.0.4:8008',
+        sourceList: [],
+        basicData: {}
+      })
+
+      const basicData = computed(() => {
+        return state.basicData || {}
+      })
+
+      onMounted(async() => {
+        getHouseSource()
+      })
+
+      /**
+       * url: https://static.hezhongfangchan.com/static/web/h5/houseSource.html?token=0799640f-a86f-422d-9710-16e841fc6a3c&env=develop&houseId=1636310444056420353
+       * url: http://192.168.0.4:8001/static/web/h5/houseSource.html?env=develop&houseId=1636310444056420353
+       * houseId: 房源id
+       * env: develop || production
+       **/
+      const getUrlParams = () => {
+        const searchUrl = location.search
+        const params = new URLSearchParams(searchUrl)
+        const valueObj = Object.fromEntries(params)
+        return valueObj
+      }
+
+      // url参数
+      const urlParams = getUrlParams()
+
+      // axios实例
+      const instance = axios.create({
+        baseURL: urlParams.env === 'production' ? state.pro : state.dev,
+        timeout: 30000,
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${urlParams.token}`
+        },
+      })
+
+      // 获取房源分
+      const getHouseSource = () => {
+        instance
+          .get(`/business/houseSecondDetails/queryHousingScore/${urlParams.houseId}`)
+          .then((res) => {
+            const data = res.data && res.data.data ? res.data.data : res.data
+            state.basicData = data
+            state.sourceList = [
+              data.priceSubtotal, //价格竞争
+              data.advantageSubtotal, //房源优势
+              data.cooperateSubtotal, //业务配合度
+              data.hezSubtotal, //住房宝热度
+              data.houseSubtotal, //房源热度
+            ]
+            initChart()
+            loading.value = false
+          })
+          .catch((err) => {
+            loading.value = false
+            console.log('err:', err)
+          })
+      }
+
+      const initChart = () => {
+        // 基于准备好的dom，初始化echarts实例
+        const myChart = echarts.init(document.querySelector('#chart'), null, {
+          renderer: 'canvas',
+          useDirtyRect: false
+        })
+        // 指定图表的配置项和数据
+        const option = {
+          title: {
+            text: '房源分',
+          },
+          legend: [],
+          radar: {
+            indicator: [
+              { name: '价格竞争力', max: 10 },
+              { name: '房源优势', max: 10 },
+              { name: '业主配合度', max: 10 },
+              { name: '住房宝热搜', max: 10 },
+              { name: '房源热度', max: 10 },
+            ],
+          },
+          series: [
+            {
+              name: 'Budget vs spending',
+              type: 'radar',
+              symbol: 'circle',
+              data: [{ name: 'houseCode', value: state.sourceList }],
+              itemStyle: {
+                normal: {
+                  borderWidth: 0,
+                  color: '#3370FF',
+                },
+              },
+              label: {
+                normal: {
+                  show: true,
+                  fontSize: '18',
+                  formatter(params) {
+                    return params.value
+                  },
+                },
+              },
+            },
+          ],
+        }
+        // 使用刚指定的配置项和数据显示图表。
+        myChart.setOption(option)
+      }
+
+      return {
+        state,
+        loading,
+        basicData
+      }
+    }
+  })
+  app.use(vant);
+  app.use(vant.Skeleton);
+  app.mount('#app')
+</script>
+</body>
+</html>

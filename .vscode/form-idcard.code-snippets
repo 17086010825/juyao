@@ -1,0 +1,30 @@
+{
+  "element身份证号": {
+    "prefix": "form-idcard",
+    "body": [
+      "<el-form-item",
+      "\tlabel=\"身份证号\"",
+      "\tprop=\"AAAAA\"",
+      "\t:rules=\"[",
+      "\t\t$3{",
+      "\t\t\trequired: false,",
+      "\t\t\tvalidator: checkIdCard,",
+      "\t\t\ttrigger: 'change',",
+      "\t\t},",
+      "\t\t{",
+      "\t\t\trequired: true,",
+      "\t\t\tmessage: '请输入身份证号',",
+      "\t\t\ttrigger: 'blur',",
+      "\t\t},",
+      "\t\t{",
+      "\t\t\tvalidator: checkIdCard,",
+      "\t\t\ttrigger: 'change',",
+      "\t\t}",
+      "\t]\"",
+      ">",
+      "\t<el-input v-model=\"formState.AAAAA\" placeholder=\"请输入身份证号\" />",
+      "</el-form-item>"
+    ],
+    "description": "el-form-idcard"
+  }
+}

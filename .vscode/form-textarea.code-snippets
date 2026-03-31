@@ -1,0 +1,31 @@
+{
+  "element文本域": {
+    "prefix": "form-textarea",
+    "body": [
+      "<el-form-item",
+      "\tlabel=\"备注\"",
+      "\tprop=\"remarks\"",
+      "\t:rules=\"[",
+      "\t\t{",
+      "\t\t\trequired: false,",
+      "\t\t\tmin: 1,",
+      "\t\t\tmax: 100,",
+      "\t\t\ttrigger: 'change',",
+      "\t\t\tmessage: '1~100个字符',",
+      "\t\t},",
+      "\t]\"",
+      ">",
+      "\t<el-input",
+      "\t\tv-model=\"formState.remarks\"",
+      "\t\ttype=\"textarea\"",
+      "\t\t:autosize=\"{ minRows: 2, maxRows: 4 }\"",
+      "\t\tshow-word-limit",
+      "\t\tmaxlength=\"100\"",
+      "\t\tplaceholder=\"请输入备注信息\"",
+      "\t\tstyle=\"width: 100%\"",
+      "\t/>",
+      "</el-form-item>"
+    ],
+    "description": "el-form-textarea"
+  }
+}

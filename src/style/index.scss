@@ -1,0 +1,157 @@
+@import './mixin.scss';
+@import './transition.scss';
+@import './element-plus.scss';
+@import './sidebar.scss';
+@import './dark.scss';
+@import './jy.scss';
+@import './component.scss';
+@import './cssInJs.scss';
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizelegibility;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', '微软雅黑', Arial, sans-serif;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+label {
+  font-weight: 700;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+div:focus {
+  outline: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.clearfix {
+  &::after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: ' ';
+    clear: both;
+    height: 0;
+  }
+}
+
+/* 头部用户信息样式重置 */
+.hidden {
+  display: none !important;
+}
+
+/* 灰色模式 */
+.html-grey {
+  filter: grayscale(100%);
+}
+
+/* 色弱模式 */
+.html-weakness {
+  filter: invert(80%);
+}
+
+.pc-spacing {
+  margin: 10px;
+}
+
+.mobile-spacing {
+  margin: 0;
+}
+
+/* 重置el-tree checkbox框大小 */
+.hz-tree {
+  .el-checkbox__inner {
+    width: 16px;
+    height: 16px;
+  }
+  .el-checkbox__inner::after {
+    height: 10px;
+    left: 6px;
+  }
+}
+
+.flex-start-form-item {
+  .vxe-form--item-inner {
+    align-items: flex-start;
+  }
+}
+
+.el-cascader-panel {
+  height: 200px;
+}
+
+/* 人员检索框，折叠tag展示样式 BEGIN */
+.people-cascader .el-cascader__tags {
+  z-index: 9 !important;
+}
+.people-cascader .el-input__inner {
+  height: 32px !important;
+}
+.people-cascader .el-cascader__tags .el-tag--light {
+  position: relative;
+  top: 14px;
+}
+.people-cascader .el-cascader__tags .el-cascader__collapse-tags {
+  position: relative;
+  top: -14px;
+}
+/* 人员检索框，折叠tag展示样式 END */
+
+/* 列表点击列展示条件popover提示信息 BEGIN */
+.popover-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: center;
+  cursor: pointer;
+}
+.popover-panel-box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  .popover-panel-item {
+    display: flex;
+    background: #d4e1ff;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+  }
+}
+/* 列表点击列展示条件popover提示信息 END */

@@ -1,0 +1,17 @@
+{
+  "选人": {
+    "prefix": "c-PeopleSearch",
+    "body": [
+      "<PeopleSearch v-model=\"formData.userIdList\" ref=\"peopleSearchRef\" />",
+      "watch(",
+      "() => formData.userIdList,",
+      "() => {",
+        "formData.userId = formData.userIdList[formData.userIdList.length - 1]",
+      "},",
+      "{ deep: true,}",
+      ")"
+
+    ],
+    "description": "el-form-radio"
+  }
+}

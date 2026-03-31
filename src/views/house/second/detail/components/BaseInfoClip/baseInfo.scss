@@ -1,0 +1,195 @@
+// 房源简介
+.find {
+  // padding-left: 21px;
+  padding: 0 21px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  margin-bottom: 14px;
+  .square {
+    width: 160px;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+  }
+  .flex-left {
+    display: flex;
+    align-items: flex-start;
+  }
+  .flex-right {
+    min-width: 236px;
+    .price {
+      .price-sale {
+        text-align: right;
+        span {
+          &:first-child {
+            display: inline-block;
+            margin-bottom: 20px;
+          }
+        }
+      }
+      .divider {
+        display: inline-block;
+        width: 1px;
+        height: 10px;
+        background: #989ea6;
+        margin: 0 8px;
+      }
+    }
+  }
+  .info-wrap {
+    padding-left: 24px;
+    .tag-box {
+      display: flex;
+      flex-wrap: wrap;
+      .tag-left {
+        padding: 2px 6px;
+        background: #ff3947;
+        color: #fff;
+        margin-right: 8px;
+        line-height: 24px;
+        min-width: 80px;
+        text-align: center;
+      }
+      .tag-loop {
+        margin-top: 8px;
+        padding: 2px 6px;
+        background: #f7e0d5;
+        color: #f44d03;
+        margin-right: 8px;
+        line-height: 24px;
+        min-width: 80px;
+        text-align: center;
+      }
+    }
+    .address {
+      padding-top: 10px;
+      display: flex;
+      align-items: center;
+      .tung-btn {
+        padding: 4px;
+        color: #3370ff;
+        margin-left: 15px;
+      }
+      .address-icon {
+        display: inline-block;
+        width: 15px;
+        height: 15px;
+        background: url('@/assets/address.png');
+        background-size: 100% 100%;
+        margin-left: 5px;
+        cursor: pointer;
+      }
+      .reject-btn {
+        padding: 4px;
+        margin-left: 0;
+      }
+    }
+  }
+  .owner {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 23px;
+  }
+}
+
+.status-title {
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+  background: rgba(255, 170, 43, 0.11);
+  border-radius: 2px;
+  text-align: center;
+  font-size: 12px;
+  font-family: PingFangSC-Semibold, PingFang SC;
+  font-weight: 600;
+  color: #ff9900;
+  line-height: 20px;
+}
+// 主标题
+.main-title {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2329;
+  line-height: 30px;
+}
+.sub-title {
+  font-size: 14px;
+  font-weight: 400;
+  color: #989ea6;
+  line-height: 22px;
+}
+.hz-mr8 {
+  margin-right: 8px;
+}
+// 价格
+.price {
+  color: #ff5e21;
+  padding-right: 30px;
+  margin-top: -15px;
+  text-align: right;
+  .num {
+    font-size: 40px;
+    height: 48px;
+    line-height: 48px;
+    font-family: '字体1';
+    margin-right: 4px;
+  }
+  .unit {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .price-content {
+    font-size: 14px;
+    font-weight: 400;
+    height: 22px;
+    color: #1f2329;
+    line-height: 22px;
+    text-align: right;
+    .sub-title {
+      width: 159px;
+      font-size: 22px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      font-weight: 600;
+      color: #1f2329;
+      // margin-right: 5px;
+    }
+  }
+  .look {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: url('@/assets/look.png');
+    background-size: 100% 100%;
+    cursor: pointer;
+    margin-left: 10px;
+  }
+}
+.mr11 {
+  color: #3370ff;
+  cursor: pointer;
+}
+.mr10 {
+  margin-right: 10px;
+}
+.vertical-line {
+  margin: 0 10px;
+}
+.hz-flex-row-end {
+  display: flex;
+  justify-content: flex-end;
+}
+.staff-btn {
+  background: rgba(51, 112, 255, 0.2);
+  border-radius: 3px;
+  padding: 4px 6px;
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+  font-weight: 400;
+  color: #3370ff;
+  // margin-right: 16px;
+}

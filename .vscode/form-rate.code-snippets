@@ -1,0 +1,21 @@
+{
+  "element评分": {
+    "prefix": "form-rate",
+    "body": [
+      "<el-form-item",
+      "\tlabel=\"意愿\"",
+      "\tprop=\"AAAAA\"",
+      "\t:rules=\"[",
+      "\t\t{",
+      "\t\t\trequired: false,",
+      "\t\t\tmessage: '请选择意愿',",
+      "\t\t\ttrigger: 'change',",
+      "\t\t},",
+      "\t]\"",
+      ">",
+      "\t<el-rate v-model=\"formState.YY\" :max=\"3\" size=\"large\" text-color=\"#ff9900\" disabled-void-color=\"#ccc\" />",
+      "</el-form-item>"
+    ],
+    "description": "el-form-rate"
+  }
+}

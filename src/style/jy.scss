@@ -1,0 +1,247 @@
+/* 该样式下input框、select框、日期选择框默认继承100%宽度,label加粗 */
+.jy-form {
+  .el-form-item__label {
+    font-weight: 700;
+  }
+  .el-select {
+    width: 100%;
+  }
+  .el-date-editor {
+    width: 100%;
+    .el-input__wrapper {
+      width: 100%;
+    }
+  }
+}
+
+// 呈两列展示
+.jy-grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+// 呈三列展示
+.jy-grid-three {
+  display: grid;
+  grid-template-columns: repeat(3, 33.33%);
+}
+
+/* 改样式下input框和select框长度一致 */
+.jy-el-inline-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  .el-select {
+    width: 100%;
+  }
+}
+
+/* 改样式下select框长度自动拉伸至100% */
+.jy-el-select {
+  width: 100%;
+}
+
+/* 该样式下select框长度为100px */
+.jy-mixin-select {
+  width: 140px;
+}
+
+/* text-align: center */
+.jy-text-center {
+  text-align: center;
+}
+
+/* 表格操作按钮 */
+.jy-table-operator-box {
+  display: flex;
+  flex-wrap: wrap;
+  .el-link {
+    padding-left: 8px;
+    padding-right: 8px;
+    white-space: nowrap;
+    &:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+  }
+}
+/* 字体加粗 属性持续更新中 */
+.jy-font-bold.is-link {
+  font-weight: bold;
+}
+
+/* 灰色字体 */
+.jy-font-gray {
+  color: #989ea6 !important;
+}
+
+/* 背景灰色-黑色字体 */
+.jy-bg-gray {
+  border-radius: 1px;
+  background: #d9d9d9;
+  color: #1f2329;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+/* 背景绿色-绿色字体 */
+.jy-bg-green {
+  border-radius: 1px;
+  background: #cdecdb;
+  color: #1aa259;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+/* 背景红色-红色字体 */
+.jy-bg-red {
+  border-radius: 1px;
+  color: #fc3d4b;
+  background: #ffc5c9;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+.jy-font-color-red {
+  color: #fc3d4b;
+  font-size: 14px;
+}
+/* 背景蓝色-蓝色字体 */
+.jy-bg-blue {
+  border-radius: 1px;
+  color: #3370ff;
+  background: #d4e1ff;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+/* 背景橙色-橙色字体 */
+.jy-bg-orange {
+  border-radius: 1px;
+  color: #f39700;
+  background: #ffe8c3;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+.jy-col-right {
+  text-align: right;
+}
+
+/* 背景浅白色-橙红色字体 */
+.jy-bg-white-orange {
+  border-radius: 1px;
+  color: #f44d03;
+  background: #f6ebeb;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+
+/* 背景红色-白色字体 */
+.jy-bg-red-white {
+  border-radius: 1px;
+  color: #fff;
+  background: #ff3947;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+
+// 禁用样式
+.disabled-style .el-input .el-input__wrapper {
+  background-color: #f5f7fa !important;
+}
+// 左边距
+.jy-padding-l10 {
+  padding-left: 10px;
+}
+// 注册全局颜色
+:root {
+  --jy-color-blue: #3370ff;
+  --jy-color-red: #fc3d4b;
+  --jy-color-green: #1aa259;
+  --jy-color-orange: #fc9324;
+  --jy-color-grey: #d9d9d9;
+}
+
+// 左边距
+.jy-margin-l10 {
+  margin-left: 10px;
+}
+
+// ElMessageBox.alert 样式
+.jy-success-tip {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.jy-success-tip .svg {
+  margin-bottom: 20px;
+}
+.jy-success-tip .title {
+  font-size: 18px;
+  font-weight: bold;
+  padding-bottom: 10px;
+}
+.jy-success-tip .sub-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+.jy-sort-btn {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dcdfe6;
+  padding: 0 10px;
+  border-radius: 4px;
+  &:hover {
+    color: #409eff;
+    border-color: #c5e1ff;
+    background-color: #ebf5ff;
+    outline: 0;
+    cursor: pointer;
+  }
+  &.active {
+    color: #409eff;
+    border-color: #409eff;
+    background-color: #ebf5ff;
+    outline: 0;
+  }
+}
+
+.jy-plain-btn {
+  background: #ebf5ff;
+  border-radius: 16px;
+  font-size: 12px;
+  border-color: #9fceff;
+  line-height: 22px;
+  padding: 0px 10px;
+  border: 1px solid #9fceff;
+  height: 24px;
+  label {
+    font-size: 12px;
+  }
+}
+
+/** 三级消息通知 */
+.jy-third-level-notify {
+  left: 45vw !important;
+  top: 45vh !important;
+  width: 300px;
+
+  .jy-third-level-box {
+    width: 280px;
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    font-size: 16px;
+    .level-box-msg {
+      font-weight: bold;
+    }
+    .level-box-btn {
+      cursor: pointer;
+      color:#3370ff;
+      font-size: 15px;
+    }
+  }
+}
+
+.jy-dialog-body .el-dialog__body {
+  padding-top: 0 ;
+  padding-bottom: 10px;
+}

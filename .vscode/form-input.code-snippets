@@ -1,0 +1,34 @@
+{
+  "element输入框": {
+    "prefix": "form-input",
+    "body": [
+      "<el-form-item",
+      "\tlabel=\"姓名$1\"",
+      "\tprop=\"AAAAA$2\"",
+      "\t:rules=\"[",
+      "\t\t$3{",
+      "\t\t\trequired: false,",
+      "\t\t\tmin: 1$4,",
+      "\t\t\tmax: 50$5,",
+      "\t\t\tmessage: '请输入1$6~50$7个字符之间',",
+      "\t\t\ttrigger: 'change',",
+      "\t\t},",
+      "\t\t$8{",
+      "\t\t\trequired: true,",
+      "\t\t\tmessage: '请输入$9',",
+      "\t\t\ttrigger: 'blur',",
+      "\t\t},",
+      "\t\t$10{",
+      "\t\t\tmin: 1,$11",
+      "\t\t\tmax: 50$12,",
+      "\t\t\ttrigger: 'change',",
+      "\t\t\tvalidator: checkUserName$13",
+      "\t\t}",
+      "\t]\"",
+      ">",
+      "\t<el-input v-model=\"formState.AAAAA\" placeholder=\"请输入\" />",
+      "</el-form-item>"
+    ],
+    "description": "el-form-input"
+  }
+}

@@ -1,0 +1,6 @@
+[
+  {
+    "type": "menu",
+    "list": ["title", "menuType", "name", "path", "component", "redirect", "icon", "ord", "perm", "flagHandle", "permSign"]
+  }
+]

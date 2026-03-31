@@ -1,0 +1,16 @@
+/* 业务样式 */
+
+/* 客源详情-买新房-报备规则弹窗 */
+.report-rule-dialog .el-dialog__body {
+  padding: 0 16px;
+}
+// 交易-单据详情
+.depositDetail {
+  .el-dialog__header {
+    padding: 0;
+  }
+
+  .el-dialog__body {
+    padding: 12px 0;
+  }
+}

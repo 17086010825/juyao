@@ -1,0 +1,103 @@
+.el-table--border th.el-table__cell,
+.el-table.is-scrolling-none th.el-table-fixed-column--left,
+.el-table.is-scrolling-none th.el-table-fixed-column--right {
+  background: rgb(232, 232, 232);
+}
+
+.search-box {
+  padding: 20px 20px 10px 20px;
+  border: 1px solid rgb(187, 187, 187);
+  background: #fff;
+  margin: 10px 0 20px 0;
+  display: flex;
+  font-size: 14px;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.flex-search-input {
+  display: flex;
+  flex: 1;
+
+  .search-input-width {
+    width: 40%;
+    margin-left: 30px;
+  }
+
+  .search-button {
+    margin-left: 10%;
+  }
+}
+
+.search-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+
+  .table-pagination {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+.op-button {
+  margin-left: 75px;
+}
+
+.tab-card {
+  margin-top: 20px;
+}
+
+.tab-card:first-child {
+  margin-top: 0;
+}
+
+.el-tabs__item {
+  font-size: 16px;
+}
+.header-btn {
+  display: flex;
+  .btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: var(--el-font-size-base);
+    font-family: PingFangSC-Regular, PingFang SC;
+    padding: 8px 15px;
+    color: #646a73;
+    border: 1px solid #d0d6df;
+    cursor: pointer;
+    &.current {
+      background: var(
+        --el-radio-button-checked-bg-color,
+        var(--el-color-primary)
+      );
+      border: var(
+        --el-radio-button-checked-border-color,
+        var(--el-color-primary)
+      );
+      border-radius: var(--el-border-radius-base) 0 0
+        var(--el-border-radius-base);
+      color: #fff;
+    }
+    &.current:last-child {
+      border-radius: 0 var(--el-border-radius-base) var(--el-border-radius-base)
+        0;
+    }
+    &.current:first-child {
+      border-radius: var(--el-border-radius-base) 0 0
+        var(--el-border-radius-base);
+    }
+  }
+}
+.btn-text-box {
+  .el-link {
+    padding-left: 8px;
+    padding-right: 8px;
+    &:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+  }
+}

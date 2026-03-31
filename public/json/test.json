@@ -1,0 +1,82 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "vueMenus": [
+      {
+        "id": "1582532985887862786",
+        "parentId": 0,
+        "children": [
+          {
+            "id": "1582537069902614530",
+            "parentId": "1582532985887862786",
+            "children": [
+              {
+                "id": "1582537666101956610",
+                "parentId": "1582537069902614530",
+                "children": [],
+                "version": 2,
+                "title": "人事档案",
+                "menuType": 1,
+                "menuTypeName": "菜单",
+                "icon": "IF-icon-home",
+                "path": "/personnel/management/archives",
+                "component": "/src/views/personnel/management/archives/index",
+                "name": "archives",
+                "flagLeaf": null,
+                "flagHandle": 0,
+                "status": 1,
+                "redirect": null,
+                "ord": 1
+              }
+            ],
+            "version": 5,
+            "title": "人事管理",
+            "menuType": 1,
+            "menuTypeName": "菜单",
+            "icon": "IF-icon-home",
+            "path": "/personnel/management",
+            "name": "management",
+            "flagLeaf": null,
+            "flagHandle": 0,
+            "status": 1,
+            "redirect": "/personnel/management/archives",
+            "ord": 1
+          },
+          {
+            "id": "1582537304448094209",
+            "parentId": "1582532985887862786",
+            "children": [],
+            "version": 1,
+            "title": "相关设置",
+            "menuType": 1,
+            "menuTypeName": "菜单",
+            "icon": "IF-icon-home",
+            "path": "/personnel/setting",
+            "component": "/src/views/personnel/setting/index",
+            "name": "setting",
+            "flagLeaf": null,
+            "flagHandle": 0,
+            "status": 1,
+            "redirect": null,
+            "ord": 1
+          }
+        ],
+        "version": 7,
+        "title": "人事管理",
+        "menuType": 1,
+        "menuTypeName": "菜单",
+        "icon": "IF-icon-home",
+        "path": "/personnel",
+        "name": "personnel",
+        "flagLeaf": null,
+        "flagHandle": 0,
+        "status": 1,
+        "redirect": "/personnel/management",
+        "ord": 1
+      }
+    ],
+    "perms": null,
+    "userId": null
+  }
+}

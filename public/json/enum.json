@@ -1,0 +1,6 @@
+{
+  "DeptTypeEnum": "部门类型",
+  "UserChangeTypeEnum": "变动类型",
+  "UserTenureEnum": "在职状态",
+  "UserStatusEnum": "用户状态"
+}

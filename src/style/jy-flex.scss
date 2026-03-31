@@ -1,0 +1,49 @@
+.jy-flex-col {
+  display: flex;
+  flex-direction: column;
+}
+.jy-flex-row {
+  display: flex;
+  flex-direction: row;
+}
+.jy-justify-start {
+  display: flex;
+  justify-content: flex-start;
+}
+.jy-justify-center {
+  display: flex;
+  justify-content: center;
+}
+
+.jy-justify-end {
+  display: flex;
+  justify-content: flex-end;
+}
+.jy-justify-evenly {
+  display: flex;
+  justify-content: space-evenly;
+}
+.jy-justify-around {
+  display: flex;
+  justify-content: space-around;
+}
+.jy-justify-between {
+  display: flex;
+  justify-content: space-between;
+}
+.jy-align-start {
+  display: flex;
+  align-items: flex-start;
+}
+.jy-align-center {
+  display: flex;
+  align-items: center;
+}
+.jy-align-end {
+  display: flex;
+  align-items: flex-end;
+}
+.jy-align-baseline {
+  display: flex;
+  align-items: baseline;
+}

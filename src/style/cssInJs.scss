@@ -1,0 +1,86 @@
+// 盒模型
+@for $i from 0 to 1000 {
+  .w-#{$i}px {
+    width: #{$i}px;
+  }
+
+  .h-#{$i}px {
+    height: #{$i}px;
+  }
+
+  .p-#{$i}px {
+    padding: #{$i}px;
+  }
+  .pt-#{$i}px {
+    padding-top: #{$i}px;
+  }
+  .pb-#{$i}px {
+    padding-bottom: #{$i}px;
+  }
+  .pl-#{$i}px {
+    padding-left: #{$i}px;
+  }
+  .pr-#{$i}px {
+    padding-right: #{$i}px;
+  }
+  .px-#{$i}px {
+    padding-left: #{$i}px;
+    padding-right: #{$i}px;
+  }
+  .py-#{$i}px {
+    padding-top: #{$i}px;
+    padding-bottom: #{$i}px;
+  }
+  .m-#{$i}px {
+    margin: #{$i}px;
+  }
+  .mt-#{$i}px {
+    margin-top: #{$i}px;
+  }
+  .mb-#{$i}px {
+    margin-bottom: #{$i}px;
+  }
+  .mr-#{$i}px {
+    margin-right: #{$i}px;
+  }
+  .ml-#{$i}px {
+    margin-left: #{$i}px;
+  }
+  .mx-#{$i}px {
+    margin-left: #{$i}px;
+    margin-right: #{$i}px;
+  }
+  .my-#{$i}px {
+    margin-top: #{$i}px;
+    margin-bottom: #{$i}px;
+  }
+}
+.w-full {
+  width: 100%;
+}
+.h-full {
+  height: 100%;
+}
+// 定位和布局
+.absolute {
+  position: absolute;
+}
+.relative {
+  position: relative;
+}
+.fixed {
+  position: fixed;
+}
+
+.flex {
+  display: flex;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+@for $i from 0 to 1000 {
+  .gap-#{$i}px {
+    grid-gap: #{$i}px;
+    gap: #{$i}px;
+  }
+}

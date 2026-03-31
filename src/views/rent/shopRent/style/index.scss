@@ -1,0 +1,53 @@
+.main-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  .dashed {
+    margin: 0 40px;
+    border-bottom: 1px dashed #dbdee9;
+  }
+  .text-box {
+    display: flex;
+    margin: 16px 0;
+    &.item-1 {
+      grid-column-start: 1;
+      grid-column-end: 4;
+    }
+    &.item-2 {
+      grid-column-start: 1;
+      grid-column-end: 3;
+    }
+    &.center {
+      text-align: center;
+    }
+    .title {
+      display: block;
+      padding-right: 8px;
+      min-width: 110px;
+      color: #989ea6;
+      text-align: right;
+    }
+    .text {
+      display: block;
+      padding-right: 40px;
+      color: #1f2329;
+      &.remark {
+      }
+      &.blue {
+        color: #3370ff;
+        cursor: pointer;
+      }
+    }
+  }
+}
+.aside-item {
+  display: flex;
+  margin: 20px 0;
+  padding-left: 20px;
+  grid-gap: 10px;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+  color: #646a73;
+  .text {
+    color: #1f2329;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "console信息": {
+    "prefix": "log",
+    "body": [
+      "console.log(",
+      "\t`%c params:`,",
+      "\t`background: #222; color: #bada55`,",
+      "\tparams",
+      ")"
+    ],
+    "description": "el-form-input"
+  }
+}

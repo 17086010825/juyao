@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "roleName": "管理员",
+    "roleDesc": "最帅的人",
+    "createTime": "2022-12-12 12:12:12",
+    "createByName": "张三"
+  },
+  {
+    "id": 2,
+    "roleName": "店长",
+    "roleDesc": "最帅的人em...",
+    "createTime": "2022-12-12 12:12:12",
+    "createByName": "张三"
+  },
+  {
+    "id": 3,
+    "roleName": "经纪人",
+    "roleDesc": "最帅的人em...",
+    "createTime": "2022-12-12 12:12:12",
+    "createByName": "张三"
+  }
+]

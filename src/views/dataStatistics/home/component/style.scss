@@ -1,0 +1,50 @@
+.module-1 {
+  display: flex;
+  margin-top: 22px;
+  .echart-box-1 {
+    display: flex;
+    width: 66%;
+    border: 1px solid #ebedef;
+    .box {
+      width: 50%;
+    }
+  }
+  .echart-box-2 {
+    width: 33%;
+    border: 1px solid #ebedef;
+    margin-left: 18px;
+    padding: 20px;
+  }
+}
+
+.module-2-common {
+  display: flex;
+  margin-top: 24px;
+  .ranking,
+  .cover {
+    width: 49%;
+    border: 1px solid #ebedef;
+    padding: 20px;
+  }
+  .cover {
+    margin-right: 21px;
+  }
+}
+.module-3 {
+  padding: 20px;
+  border: 1px solid #ebedef;
+  margin-top: 24px;
+}
+.broker {
+  .title {
+    color: #1f2329;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+}
+.im-ranking{margin-right: 21px;}
+.im-cover{margin-right: 0px!important;}
+:deep(.el-table .tr-blue) {
+  color: #3370ff !important;
+}

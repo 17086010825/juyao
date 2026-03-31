@@ -1,0 +1,24 @@
+{
+  "element单选框组": {
+    "prefix": "form-radio",
+    "body": [
+      "<el-form-item",
+      "\tlabel=\"需求类型$1\"",
+      "\tprop=\"AAAAA$2\"",
+      "\t:rules=\"[",
+      "\t\t{",
+      "\t\t\trequired: true$3,",
+      "\t\t\tmessage: '请选择$4',",
+      "\t\t\ttrigger: 'change',",
+      "\t\t}",
+      "\t]\"",
+      ">",
+      "\t<el-radio-group v-model=\"formState.AAAAA$5\">",
+      "\t\t<el-radio v-for=\"item in enumMap['DeptTypeEnum$6']\" :key=\"item.code\" :label=\"item.code\">{{ item.label }}</el-radio>",
+      "\t\t<el-radio :label=\"1\">买二手房</el-radio>$7",
+      "\t</el-radio-group>",
+      "</el-form-item>"
+    ],
+    "description": "el-form-radio"
+  }
+}

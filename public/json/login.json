@@ -1,0 +1,12 @@
+{
+  "access_token": "AA_048mcVf3NvLWnB_4jAeon5CVze4jsSb__",
+  "code": 200,
+  "expires_in": 172799,
+  "message": "登录成功！",
+  "phoneNumber": "17086010825",
+  "refresh_token": "AA_048mcVf3NvLWnB_4jAeon5CVze4jsSb__",
+  "scope": "all",
+  "token_type": "Bearer",
+  "userId": 4,
+  "username": "administrator2"
+}

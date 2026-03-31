@@ -1,0 +1,1376 @@
+[
+  {
+    "name": "build",
+    "path": "/build",
+    "component": "Layout",
+    "redirect": "/build/home",
+    "meta": {
+      "title": "楼盘字典",
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1
+    },
+    "children": [
+      {
+        "name": "buildHome",
+        "path": "/build/home",
+        "component": "views/build/index",
+        "meta": {
+          "title": "楼盘字典首页",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "villageList",
+        "path": "/villageList",
+        "component": "views/build/villageList/index",
+        "meta": {
+          "title": "小区列表",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "repertory",
+    "path": "/repertory",
+    "component": "Layout",
+    "redirect": "/repertory/setting",
+    "meta": {
+      "title": "进销存管理",
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1
+    },
+    "children": [
+      {
+        "name": "repertorySettings",
+        "path": "/repertory/settings",
+        "component": "Layout",
+        "redirect": "/repertory/setting/supplier",
+        "meta": {
+          "title": "系统设置",
+          "icon": "",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "repertorySupplier",
+            "path": "/repertory/setting/supplier",
+            "component": "views/repertory/setting/supplier/index",
+            "meta": {
+              "title": "供应商",
+              "icon": "",
+              "rank": 1
+            }
+          },
+          {
+            "name": "repertoryMaterial",
+            "path": "/repertory/setting/material",
+            "component": "views/repertory/setting/material/index",
+            "meta": {
+              "title": "物料",
+              "icon": "",
+              "rank": 1
+            }
+          },
+          {
+            "name": "repertoryWarehouse",
+            "path": "/repertory/setting/warehouse",
+            "component": "views/repertory/setting/warehouse/index",
+            "meta": {
+              "title": "仓库",
+              "icon": "",
+              "rank": 1
+            }
+          },
+          {
+            "name": "repertoryParameter",
+            "path": "/repertory/setting/parameter",
+            "component": "views/repertory/setting/parameter/index",
+            "meta": {
+              "title": "结账期间",
+              "icon": "",
+              "rank": 1
+            }
+          }
+        ]
+      },
+      {
+        "name": "repertoryBeginning",
+        "path": "/repertory/beginning",
+        "component": "views/repertory/beginning/index",
+        "meta": {
+          "title": "期初库存",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "repertoryInput",
+        "path": "/repertory/input",
+        "component": "views/repertory/input/index",
+        "meta": {
+          "title": "入库单",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "repertoryOut",
+        "path": "/repertory/out",
+        "component": "views/repertory/out/index",
+        "meta": {
+          "title": "出库单",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "repertoryScheme",
+        "path": "/repertory/scheme",
+        "component": "views/repertory/scheme/index",
+        "meta": {
+          "title": "盘点",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "repertoryAccounts",
+        "path": "/repertory/accounts",
+        "component": "views/repertory/accounts/index",
+        "meta": {
+          "title": "结账",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "repertoryStatistics",
+        "path": "/repertory/statistics",
+        "component": "Layout",
+        "meta": {
+          "title": "统计报表",
+          "icon": "",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "repertoryTimeInventory",
+            "path": "/repertory/statistics/timeInventory",
+            "component": "views/repertory/statistics/timeInventory/index",
+            "meta": {
+              "title": "即时库存",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryGrn",
+            "path": "/repertory/statistics/grn",
+            "component": "views/repertory/statistics/grn/index",
+            "meta": {
+              "title": "入库单序时簿",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryDeliveryOrder",
+            "path": "/repertory/statistics/deliveryOrder",
+            "component": "views/repertory/statistics/deliveryOrder/index",
+            "meta": {
+              "title": "出库单序时簿",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryInputPayment",
+            "path": "/repertory/statistics/inputPayment",
+            "component": "views/repertory/statistics/inputPayment/index",
+            "meta": {
+              "title": "入库单付款",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryInputPayment",
+            "path": "/repertory/statistics/outCollect",
+            "component": "views/repertory/statistics/outCollect/index",
+            "meta": {
+              "title": "出库单收款",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryGainOrder",
+            "path": "/repertory/statistics/gainOrder",
+            "component": "views/repertory/statistics/gainOrder/gainOrder",
+            "meta": {
+              "title": "盘盈单",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryLossOrder",
+            "path": "/repertory/statistics/lossOrder",
+            "component": "views/repertory/statistics/lossOrder/lossOrder",
+            "meta": {
+              "title": "盘亏单",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryGoodsDetail",
+            "path": "/repertory/statistics/goodsDetail",
+            "component": "views/repertory/statistics/goodsDetail/index",
+            "meta": {
+              "title": "物料收发明细表",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryGoodsSummary",
+            "path": "/repertory/statistics/goodsSummary",
+            "component": "views/repertory/statistics/goodsSummary/index",
+            "meta": {
+              "title": "物料收发汇总表",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repertoryDeptSummary",
+            "path": "/repertory/statistics/deptSummary",
+            "component": "views/repertory/statistics/deptSummary/index",
+            "meta": {
+              "title": "部门出库单汇总",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "businessSchool",
+    "path": "/businessSchool",
+    "component": "Layout",
+    "redirect": "/businessSchool/management",
+    "meta": {
+      "title": "商学院",
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1
+    },
+    "children": [
+      {
+        "name": "swiperManagement",
+        "path": "/businessSchool/management/swiper",
+        "component": "views/businessSchool/management/swiper",
+        "meta": {
+          "title": "轮播图管理",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "taskManagement",
+        "path": "/businessSchool/management/task",
+        "component": "views/businessSchool/management/task",
+        "meta": {
+          "title": "任务管理",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "taskStatisticManagement",
+        "path": "/businessSchool/management/taskStatistic",
+        "component": "views/businessSchool/management/taskStatistic",
+        "meta": {
+          "title": "任务统计",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "videoManagement",
+        "path": "/video/management",
+        "component": "views/businessSchool/management/video",
+        "meta": {
+          "title": "视频素材管理",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "classManagement",
+        "path": "/class",
+        "component": "Layout",
+        "meta": {
+          "title": "课程管理",
+          "icon": "",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "classType",
+            "path": "/businessSchool/management/type",
+            "component": "views/businessSchool/management/classType",
+            "meta": {
+              "title": "课程分类",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "supervise",
+            "path": "/businessSchool/management/lessonList",
+            "component": "views/businessSchool/management/lessonList/index",
+            "hidden": true,
+            "meta": {
+              "title": "课程管理",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "details",
+            "path": "/businessSchool/management/detail",
+            "component": "views/businessSchool/management/lessonList/detail",
+            "hidden": true,
+            "meta": {
+              "showLink": false,
+              "title": "课程详情",
+              "icon": "",
+              "rank": 2
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "lessonManagement",
+        "path": "/businessSchool/management/lesson",
+        "component": "views/businessSchool/management/lesson",
+        "meta": {
+          "title": "课程统计",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "lessonDetail",
+        "path": "/businessSchool/management/lessonDetail",
+        "component": "views/businessSchool/management/lessonDetail",
+        "hidden": true,
+        "meta": {
+          "title": "人员学习详情",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "school",
+        "path": "/businessSchool/broker/index",
+        "component": "views/businessSchool/broker/home/index.vue",
+        "meta": {
+          "title": "商学院",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "schoolLesson",
+        "path": "/businessSchool/broker/course",
+        "component": "views/businessSchool/broker/home/course.vue",
+        "hidden": true,
+        "meta": {
+          "title": "课程",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "myLesson",
+        "path": "/businessSchool/broker/myCourses",
+        "component": "views/businessSchool/broker/home/myCourses.vue",
+        "hidden": true,
+        "meta": {
+          "title": "我的课程",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "port",
+    "path": "/port",
+    "component": "Layout",
+    "redirect": "/port/info",
+    "meta": {
+      "title": "端口管理",
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1
+    },
+    "children": [
+      {
+        "name": "portInfo",
+        "path": "/port/info",
+        "component": "views/port/info",
+
+        "meta": {
+          "title": "端口资料",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "payManagement",
+        "path": "/port/payManagement",
+        "component": "views/port/payManagement",
+        "meta": {
+          "title": "缴费管理",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "portRequest",
+        "path": "/port/portRequest",
+        "component": "views/port/portRequest",
+        "meta": {
+          "title": "端口申请",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "portCheck",
+        "path": "/port/portCheck",
+        "component": "views/port/portCheck",
+        "meta": {
+          "title": "端口审核",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "binding",
+        "path": "/port/binding",
+        "component": "views/port/binding",
+        "meta": {
+          "title": "绑定合同",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "approve",
+        "path": "/port/approve",
+        "component": "views/port/approve",
+        "meta": {
+          "title": "申请确认",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "clerk",
+        "path": "/port/clerk",
+        "component": "views/port/clerk",
+        "meta": {
+          "title": "门店审批配置",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "settlement",
+        "path": "/port/settlement",
+        "component": "views/port/settlement",
+        "meta": {
+          "title": "结算统计",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "recon",
+        "path": "/port/recon",
+        "component": "views/port/recon",
+        "meta": {
+          "title": "每日对账",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "charge",
+        "path": "/port/charge",
+        "component": "views/port/charge",
+        "meta": {
+          "title": "收费管理",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "material",
+    "path": "/material",
+    "component": "Layout",
+    "redirect": "/material/list",
+    "meta": {
+      "title": "工程装修",
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1
+    },
+    "children": [
+      {
+        "name": "materialList",
+        "path": "/material/list",
+        "component": "views/material/list",
+        "meta": {
+          "title": "工程装修单据",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "materialDetail",
+        "path": "/material/detail",
+        "component": "views/material/detail",
+        "meta": {
+          "title": "工程装修",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "materialCompany",
+        "path": "/material/company",
+        "component": "views/material/company",
+        "meta": {
+          "title": "工程资料",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "materialHistory",
+        "path": "/material/mainHistory",
+        "component": "views/material/main/mainHistory",
+        "meta": {
+          "title": "历史单据",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      },
+      {
+        "name": "lightHistory",
+        "path": "/light/lightHistory",
+        "component": "views/material/light/lightHistory",
+        "meta": {
+          "title": "历史单据",
+          "icon": "",
+          "rank": 1
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "rent",
+    "path": "/rent",
+    "component": "Layout",
+    "redirect": "/rent/shopRent",
+    "meta": {
+      "title": "门店租赁",
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1
+    },
+    "children": [
+      {
+        "name": "shopRent",
+        "path": "/rent/shopRent",
+        "component": "views/rent/shopRent/index",
+        "meta": {
+          "title": "门店租赁",
+          "icon": "",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "shopRent",
+            "path": "/rent/shopRent",
+            "component": "views/rent/shopRent/index",
+            "meta": {
+              "title": "门店租赁合同",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "rentDetail",
+            "path": "/rent/rentDetail",
+            "component": "views/rent/shopRent/detail",
+            "meta": {
+              "title": "租赁合同详情",
+              "icon": "",
+              "rank": 1,
+              "showLink": false
+            },
+            "children": []
+          },
+          {
+            "name": "PaymentOrder",
+            "path": "/rent/PaymentOrder",
+            "component": "views/rent/paymentOrder/index",
+            "meta": {
+              "title": "付款单",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "PaymentDetail",
+            "path": "/rent/PaymentDetail",
+            "component": "views/rent/paymentOrder/detail",
+            "meta": {
+              "title": "付款单详情",
+              "icon": "",
+              "rank": 1,
+              "showLink": false
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "SubleaseOrder",
+        "path": "/SubleaseOrder",
+        "component": "Layout",
+        "redirect": "/rent/subleaseOrder",
+        "meta": {
+          "title": "门店分租",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "SubleaseOrder",
+            "path": "/rent/subleaseOrder",
+            "component": "views/rent/subleaseOrder/index",
+            "meta": {
+              "title": "门店分租合同",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "SubleaseDetail",
+            "path": "/rent/subleaseDetail",
+            "component": "views/rent/subleaseOrder/detail",
+            "meta": {
+              "showLink": false,
+              "title": "分租合同详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "Receipt",
+            "path": "/rent/receipt",
+            "component": "views/rent/receipt/index",
+            "meta": {
+              "title": "收款单",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "ReceiptDetail",
+            "path": "/rent/receiptDetail",
+            "component": "views/rent/receipt/detail",
+            "meta": {
+              "showLink": false,
+              "title": "收款单详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "shop",
+        "path": "/shop",
+        "component": "Layout",
+        "redirect": "/rent/rentExchange",
+        "meta": {
+          "title": "摊销门店",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "rentExchange",
+            "path": "/rent/rentExchange",
+            "component": "views/rent/rentExchange/index",
+            "meta": {
+              "title": "房租摊销",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "exchangeDetail",
+            "path": "/rent/exchangeDetail",
+            "component": "views/rent/rentExchange/detail",
+            "meta": {
+              "showLink": false,
+              "title": "房租摊销详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "rentBillDetail",
+            "path": "/rent/amortizationOfRentBillDetail",
+            "component": "views/rent/rentExchange/amortizationOfRentBillDetail",
+            "meta": {
+              "showLink": false,
+              "title": "单据详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "amortizationStore",
+            "path": "/rent/amortizationStore",
+            "component": "views/rent/amortizationStore/index",
+            "meta": {
+              "title": "摊销门店管理",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "expense",
+            "path": "/rent/expense",
+            "component": "views/rent/expense/index",
+            "meta": {
+              "title": "费用摊销",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "expenseDetail",
+            "path": "/rent/expense/detail",
+            "component": "views/rent/expense/detail",
+            "meta": {
+              "showLink": false,
+              "title": "费用摊销详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "decorationFee",
+            "path": "/rent/decorationFee",
+            "component": "views/rent/decorationFee/index",
+            "meta": {
+              "title": "装修费摊销",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "decorationFeeDetail",
+            "path": "/rent/decorationFee/detail",
+            "component": "views/rent/decorationFee/detail",
+            "meta": {
+              "showLink": false,
+              "title": "装修费摊销详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "billDetail",
+            "path": "/rent/billDetail",
+            "component": "views/rent/decorationFee/billDetail",
+            "meta": {
+              "showLink": false,
+              "title": "装修费单据详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "goods",
+            "path": "/rent/goods",
+            "component": "views/rent/goods/index",
+            "meta": {
+              "title": "物品摊销",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "goodsDetail",
+            "path": "/rent/goods/detail",
+            "component": "views/rent/goods/detail",
+            "meta": {
+              "showLink": false,
+              "title": "物品摊销详情",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "path",
+    "path": "personnel",
+    "component": "Layout",
+    "redirect": "/personnel/management",
+    "meta": {
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1,
+      "title": "人事管理"
+    },
+    "children": [
+      {
+        "name": "management",
+        "path": "/personnel/management",
+        "component": "views/personnel/management/index",
+        "meta": {
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1,
+          "title": "人事管理"
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "backmanagement",
+    "path": "/backmanagement",
+    "component": "Layout",
+    "redirect": "/backmanagement/menu",
+    "meta": {
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1,
+      "title": "后台管理"
+    },
+    "children": [
+      {
+        "name": "menu",
+        "path": "/backmanagement/menu",
+        "component": "views/backmanagement/menu/index",
+        "meta": {
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1,
+          "title": "菜单管理"
+        },
+        "children": []
+      },
+      {
+        "name": "role",
+        "path": "/backmanagement/role",
+        "component": "views/backmanagement/role/index",
+        "meta": {
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1,
+          "title": "角色管理"
+        },
+        "children": []
+      },
+      {
+        "name": "job",
+        "path": "/backmanagement/job",
+        "component": "views/backmanagement/job/index",
+        "meta": {
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1,
+          "title": "职务管理"
+        },
+        "children": []
+      },
+      {
+        "name": "perm",
+        "path": "/backmanagement/perm",
+        "component": "views/backmanagement/perm/index",
+        "meta": {
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1,
+          "title": "数据权限管理"
+        },
+        "children": []
+      },
+      {
+        "name": "department",
+        "path": "/backmanagement/department",
+        "component": "views/backmanagement/department/index",
+        "meta": {
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1,
+          "title": "部门管理"
+        },
+        "children": []
+      },
+      {
+        "name": "backmanagementMaterial",
+        "path": "/backmanagement/material",
+        "component": "Layout",
+        "redirect": "/backmanagement/material/mainMaterial",
+        "meta": {
+          "title": "物料管理",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "mainMaterial",
+            "path": "/backmanagement/material/mainMaterial",
+            "component": "views/adminMaterial/MainMaterial",
+            "meta": {
+              "title": "主材物料管理",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "lightMaterial",
+            "path": "/backmanagement/material/light",
+            "component": "views/adminMaterial/LightMaterial",
+            "meta": {
+              "title": "轻辅物料管理",
+              "icon": "",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "manpower",
+            "path": "/backmanagement/material/manpower",
+            "component": "views/adminMaterial/manpower",
+            "meta": {
+              "title": "人工装修",
+              "icon": "人工装修",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "scopeConfigure",
+            "path": "/backmanagement/material/scopeConfigure",
+            "component": "views/adminMaterial/scopeConfigure",
+            "meta": {
+              "title": "工程人工配置",
+              "icon": "",
+              "rank": 1
+            }
+          },
+          {
+            "name": "supplier",
+            "path": "/backmanagement/material/supplier",
+            "component": "views/adminMaterial/supplier",
+            "meta": {
+              "title": "供应商",
+              "icon": "",
+              "rank": 1
+            }
+          },
+          {
+            "name": "verify",
+            "path": "/backmanagement/material/verify",
+            "component": "views/adminMaterial/verify",
+            "meta": {
+              "title": "物料审核",
+              "icon": "",
+              "rank": 1
+            }
+          },
+          {
+            "name": "packageList",
+            "path": "/backmanagement/material/packageList",
+            "component": "views/adminMaterial/packageList",
+            "meta": {
+              "title": "套餐价格配置",
+              "icon": "",
+              "rank": 1
+            }
+          },
+          {
+            "name": "packageAudit",
+            "path": "/backmanagement/material/packageAudit",
+            "component": "views/adminMaterial/packageAudit",
+            "meta": {
+              "title": "价格配置审核",
+              "icon": "",
+              "rank": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "finance",
+    "path": "/finance",
+    "component": "Layout",
+    "meta": {
+      "title": "财务管理",
+      "icon": "IF-icon-zlunbotu",
+      "rank": 1
+    },
+    "children": [
+      {
+        "name": "MarginOrReserve",
+        "path": "/finance/marginorreserve",
+        "component": "views/finance/marginOrReserve",
+        "meta": {
+          "title": "保证金/储备金",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "beginningMarginOrReserve",
+            "path": "/finance/marginorreserve/beginning",
+            "component": "views/finance/marginOrReserve/beginning",
+            "meta": {
+              "title": "期初保证金/储备金",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "payMarginOrReserve",
+            "path": "/finance/marginorreserve/pay",
+            "component": "views/finance/marginOrReserve/pay",
+            "meta": {
+              "title": "缴纳保证金/储备金",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "extractMarginOrReserve",
+            "path": "/finance/marginorreserve/extract",
+            "component": "views/finance/marginOrReserve/extract",
+            "meta": {
+              "title": "提取保证金/储备金",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "refundMarginOrReserve",
+            "path": "/finance/marginorreserve/refund",
+            "component": "views/finance/marginOrReserve/refund",
+            "meta": {
+              "title": "退还保证金/储备金",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "expenseMarginOrReserve",
+            "path": "/finance/marginorreserve/expense",
+            "component": "views/finance/marginOrReserve/expense",
+            "meta": {
+              "title": "支出保证金/储备金",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "marginOrReserveSequenceBook",
+            "path": "/finance/marginorreserve/sequenceBook",
+            "component": "views/finance/marginOrReserve/sequenceBook",
+            "meta": {
+              "title": "保证金序时簿/储备金",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "borrowingManagement",
+        "path": "/finance/borrowingManagement",
+        "component": "views/finance/borrowingManagement",
+        "meta": {
+          "title": "借款管理",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "borrowing",
+            "path": "/finance/borrowingManagement/borrowing",
+            "component": "views/finance/borrowingManagement/borrowing",
+            "meta": {
+              "title": "借款管理",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "repayment",
+            "path": "/finance/borrowingManagement/repayment",
+            "component": "views/finance/borrowingManagement/repayment",
+            "meta": {
+              "title": "还款管理",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "financeStatistics",
+        "path": "/finance/statistics",
+        "component": "views/finance/statistics",
+        "meta": {
+          "title": "财务统计",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "transferStatus",
+            "path": "/finance/financeStatistics/transferStatus",
+            "component": "views/finance/financeStatistics/transferStatus",
+            "meta": {
+              "title": "过户状态",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "financeSetting",
+        "path": "/finance/setting",
+        "component": "views/finance/setting",
+        "meta": {
+          "title": "财务配置",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "bankCard",
+            "path": "/finance/setting/bankCard",
+            "component": "views/finance/setting/bankCard",
+            "meta": {
+              "title": "银行卡",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "feesSetting",
+            "path": "/finance/setting/feesSetting",
+            "component": "views/finance/setting/feesSetting",
+            "meta": {
+              "title": "费用配置",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "projectSetting",
+            "path": "/finance/setting/projectSetting",
+            "component": "views/finance/setting/projectSetting",
+            "meta": {
+              "title": "项目配置",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "closedReceipts",
+        "path": "/finance/closedReceipts",
+        "component": "views/finance/closedReceipts",
+        "meta": {
+          "title": "封盘单据",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "receipt",
+            "path": "/finance/closedReceipts/receipt",
+            "component": "views/finance/closedReceipts/receipt",
+            "meta": {
+              "title": "收款单",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "returnForm",
+            "path": "/finance/closedReceipts/returnForm",
+            "component": "views/finance/closedReceipts/returnForm",
+            "meta": {
+              "title": "返还单",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "feesAndExpenses",
+        "path": "/finance/feesAndExpenses",
+        "component": "views/finance/feesAndExpenses",
+        "meta": {
+          "title": "费用收支",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "feePay",
+            "path": "/finance/feesAndExpenses/feePay",
+            "component": "views/finance/feesAndExpenses/feePay",
+            "meta": {
+              "title": "费用付款",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "otherExpenses",
+        "path": "/finance/otherExpenses",
+        "component": "views/finance/otherExpenses",
+        "meta": {
+          "title": "其他收支",
+          "icon": "IF-icon-zlunbotu",
+          "rank": 1
+        },
+        "children": [
+          {
+            "name": "projectPay",
+            "path": "/finance/otherExpenses/projectPay",
+            "component": "views/finance/otherExpenses/projectPay",
+            "meta": {
+              "title": "项目付款",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          },
+          {
+            "name": "projectPayee",
+            "path": "/finance/otherExpenses/projectPayee",
+            "component": "views/finance/otherExpenses/projectPayee",
+            "meta": {
+              "title": "项目收款",
+              "icon": "IF-icon-zlunbotu",
+              "rank": 1
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]

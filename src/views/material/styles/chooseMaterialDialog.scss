@@ -1,0 +1,13 @@
+@import './index.scss';
+:deep(.el-dialog__body) {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  .dialog-footer {
+    padding: 20px 30px;
+    display: flex;
+    .grow {
+      padding-left: 20px;
+      flex-grow: 1;
+    }
+  }
+}

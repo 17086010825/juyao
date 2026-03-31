@@ -1,0 +1,52 @@
+@import './index.scss';
+.material_box {
+  background: #ffffff;
+  box-shadow: 0px 0px 10px 0px rgba(173, 173, 173, 0.5);
+  border-radius: 5px;
+  border: 1px solid #dbdee9;
+  .header {
+    display: flex;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    border-radius: 5px 5px 0px 0px;
+    border: 1px solid #dbdee9;
+    .header-title {
+      display: flex;
+      flex-grow: 1;
+      font-family: Bahnschrift;
+      font-size: 14px;
+      .ord {
+        font-size: 30px;
+        &.primary {
+          color: #3370ff;
+        }
+        &.danger {
+          color: #f56c6c;
+        }
+        &.success {
+          color: #42b983;
+        }
+        &.warning {
+          color: #ffba00;
+        }
+      }
+    }
+  }
+  .bill {
+    padding-bottom: 20px;
+    .table-box {
+      padding: 20px 0;
+      .total {
+        padding-right: 46px;
+        height: 40px;
+        background: #ecf2ff;
+        border: 1px solid #b4caff;
+        color: #3370ff;
+        font-size: 14px;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+      }
+    }
+  }
+}

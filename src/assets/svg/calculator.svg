@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>计算器</title>
+    <g id="二手房源" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图" transform="translate(-1165.000000, -36.000000)">
+            <rect fill="#FFFFFF" x="0" y="0" width="1440" height="777"></rect>
+            <g id="计算器" transform="translate(1165.000000, 36.000000)">
+                <rect id="矩形备份-28" fill="#5FA0FF" x="0" y="0" width="40" height="40" rx="20"></rect>
+                <g id="加减_add-subtract" transform="translate(11.666667, 11.666667)" stroke="#FFFFFF" stroke-linecap="square" stroke-width="2.158">
+                    <rect id="矩形" x="-1.079" y="-1.079" width="19.658" height="19.658" rx="1.4525"></rect>
+                    <line x1="10.2083333" y1="12.1527778" x2="14.0972222" y2="12.1527778" id="路径"></line>
+                    <line x1="5.34722222" y1="3.40277778" x2="5.34722222" y2="7.29166667" id="路径"></line>
+                    <line x1="7.29166667" y1="5.34722222" x2="3.40277778" y2="5.34722222" id="路径"></line>
+                    <line x1="13.6111111" y1="3.88888889" x2="3.88888889" y2="13.6111111" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,24 @@
+.processItem {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.reject {
+  margin-left: 111px;
+  margin-top: 7px;
+  display: flex;
+}
+.label {
+  flex-shrink: 0;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+  color: #989ea6;
+  line-height: 22px;
+}
+.value {
+  margin-right: 32px;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+  color: #1f2329;
+  line-height: 22px;
+}

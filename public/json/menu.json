@@ -1,0 +1,88 @@
+[
+  {
+    "id": 24,
+    "name": "backmanagement",
+    "ord": 1,
+    "parentId": 0,
+    "path": "/backmanagement",
+    "title": "后台管理",
+    "perm": "",
+    "icon": "IF-icon-zlunbotu",
+    "type": 1,
+    "component": "Layout",
+    "isLeaf": 0,
+    "children": [
+      {
+        "id": 25,
+        "name": "menu",
+        "ord": 1,
+        "parentId": 24,
+        "path": "/backmanagement/menu",
+        "title": "菜单管理",
+        "perm": "",
+        "icon": "IF-icon-zlunbotu",
+        "type": 1,
+        "component": "views/backmanagement/menu/index",
+        "children": [],
+        "isLeaf": 0
+      },
+      {
+        "id": 26,
+        "name": "role",
+        "ord": 1,
+        "parentId": 24,
+        "path": "/backmanagement/menu",
+        "title": "角色管理",
+        "perm": "",
+        "icon": "IF-icon-zlunbotu",
+        "type": 1,
+        "component": "views/backmanagement/menu/index",
+        "children": [],
+        "isLeaf": 0
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "backmanagement",
+    "ord": 1,
+    "parentId": 0,
+    "path": "/backmanagement",
+    "title": "测试模块",
+    "perm": "",
+    "icon": "IF-icon-zlunbotu",
+    "type": 1,
+    "component": "Layout",
+    "isLeaf": 0,
+    "children": [
+      {
+        "id": 31,
+        "name": "menu",
+        "ord": 1,
+        "parentId": 30,
+        "path": "/backmanagement/menu",
+        "title": "测试菜单1",
+        "perm": "",
+        "icon": "IF-icon-zlunbotu",
+        "type": 1,
+        "component": "views/backmanagement/menu",
+        "children": [],
+        "isLeaf": 0
+      },
+      {
+        "id": 32,
+        "name": "role",
+        "ord": 1,
+        "parentId": 30,
+        "path": "/backmanagement/menu",
+        "title": "测试菜单2",
+        "perm": "",
+        "icon": "IF-icon-zlunbotu",
+        "type": 1,
+        "component": "views/backmanagement/menu",
+        "children": [],
+        "isLeaf": 0
+      }
+    ]
+  }
+]

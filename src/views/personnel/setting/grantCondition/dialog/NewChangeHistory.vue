@@ -1,0 +1,130 @@
+<!--
+ * @Description: 新房交易变更记录
+ * @Version: 1.0
+ * @Author: zengxianghui
+ * @Date: 2023-03-29 18:39:24
+ * @LastEditors: zengxianghui
+ * @LastEditTime: 2023-04-18 10:19:08
+-->
+<script setup lang="ts">
+import useChangeHistory from '@/views/personnel/setting/grantCondition/hook/useChangeHistory'
+import { isLoading as loading } from '@/utils/http'
+
+const emits = defineEmits(['close'])
+const props = defineProps({
+  // 交易类型 1：一手交易 2：二手交易 3：租赁交易 4：金融交易 7：非房产交易
+  dealType: {
+    type: Number as PropType<1 | 2 | 3 | 4 | 7>,
+    required: true,
+  },
+})
+const { init, historyState, closeDialog, handleCurrentChange } =
+  useChangeHistory(props)
+
+onMounted(() => {
+  init()
+})
+</script>
+
+<template>
+  <div v-loading="loading">
+    <el-dialog
+      :model-value="true"
+      draggable
+      width="560px"
+      title="新房交易变更记录"
+      :close-on-click-modal="false"
+      :close-on-press-escape="false"
+      :before-close="
+        () => {
+          closeDialog(emits)
+        }
+      "
+    >
+      <div v-if="historyState.list?.length > 0">
+        <el-timeline v-for="item in historyState.list" :key="item">
+          <el-timeline-item type="primary" size="large" :hollow="true">
+            <div class="header">
+              <div class="header-title">{{ item.makeUserName }}</div>
+              <div class="header-des">
+                <span class="des-label">{{ item.makeUserDeptName }}</span>
+                <span class="des-label">{{ item.makeTime }}</span>
+              </div>
+            </div>
+            <div class="content">
+              <div class="content-title">中介类</div>
+              <div class="content-des">
+                <el-descriptions class="des-table" :column="2" border>
+                  <el-descriptions-item width="120px">
+                    <template #label>
+                      <div class="cell-item">有无欠款</div>
+                    </template>
+                    <div class="descriptions-item-value">
+                      {{ item.zjDebt === 1 ? '有欠款' : '不限' }}
+                    </div>
+                  </el-descriptions-item>
+                </el-descriptions>
+                <el-descriptions class="des-table" :column="2" border>
+                  <el-descriptions-item width="120px">
+                    <template #label>
+                      <div class="cell-item">是否成销</div>
+                    </template>
+                    <div class="descriptions-item-value">
+                      {{ item.zjSales === 1 ? '已成销' : '不限' }}
+                    </div>
+                  </el-descriptions-item>
+                </el-descriptions>
+                <el-descriptions class="des-table" :column="2" border>
+                  <el-descriptions-item width="120px">
+                    <template #label>
+                      <div class="cell-item">下预售证</div>
+                    </template>
+                    <div class="descriptions-item-value">
+                      {{ item.zjLicensing === 1 ? '是' : '不限' }}
+                    </div>
+                  </el-descriptions-item>
+                </el-descriptions>
+              </div>
+            </div>
+          </el-timeline-item>
+        </el-timeline>
+      </div>
+      <el-empty v-else description="暂无变更记录" />
+      <el-pagination
+        v-model:currentPage="historyState.search.current"
+        class="pagination"
+        layout="total, prev, pager, next, "
+        :background="true"
+        :page-size="2"
+        :total="historyState.total"
+        @current-change="handleCurrentChange"
+      />
+    </el-dialog>
+  </div>
+</template>
+
+<style lang="scss" scoped>
+.header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  font-weight: bold;
+  padding-bottom: 15px;
+  .header-des {
+    color: #9e9e9e;
+    .des-label {
+      padding-right: 10px;
+    }
+  }
+}
+.content {
+  .content-title {
+    padding-bottom: 10px;
+  }
+}
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+}
+</style>
